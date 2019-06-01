@@ -9,4 +9,4 @@ git clone git@github.com:dlgmlals3/madori2_client.git
 http://218.38.52.30:8082/
 
 you should reference this site
-- https://github.com/dlgmlals3/madori2_server/wiki/Home/_edit
+- https://github.com/dlgmlals3/madori2_server/wiki/Home
